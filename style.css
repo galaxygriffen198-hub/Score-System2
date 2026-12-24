@@ -1,0 +1,204 @@
+
+.score-table {
+    width: 50%;
+    border-collapse: collapse;
+    border: 1px solid aquamarine;
+    text-align: left;
+    align-items: center;
+    padding-left: 60%; 
+}
+
+.text{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color:rgb(59, 102, 135);
+    
+    
+
+}
+
+
+
+.blue {
+    cursor: pointer;
+    color: blue;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: normal;
+}
+
+
+
+.red {
+    cursor: pointer;
+    color: red;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: normal;
+
+}
+
+.green{
+    cursor: pointer;
+    color: green;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: normal;
+}
+.yellow{
+    cursor: pointer;
+    color: orange;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.orange{
+    cursor: pointer;
+    color: brown;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+
+.pink{
+    cursor: pointer;
+    color:palevioletred;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.auburn{
+    cursor: pointer;
+    color:salmon;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: normal;
+}    
+.purple{
+    cursor: pointer;
+    color: purple;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.magenta{
+    cursor: pointer;
+    color: magenta;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.teal{
+    cursor: pointer;
+    color: teal;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.a{
+    cursor: pointer;
+    color:slateblue;   
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.b{
+    cursor: pointer;
+    color:rgb(80, 160, 0);  
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+        font-weight: normal;    
+}
+.c{
+    cursor: pointer;
+    color:rgb(0, 157, 255);  
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;   
+        font-weight: normal;
+}
+.d{
+    cursor: pointer;
+    color:crimson;  
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;    
+        font-weight: normal;
+}
+.e{
+    cursor: pointer;
+    color:violet; 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+
+}
+.f{
+    cursor: pointer;
+    color:seagreen;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.g{
+    cursor: pointer;
+    color:darkblue;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.h{
+    cursor: pointer;
+    color:darkorchid; 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.i{
+    cursor: pointer;
+    color:tomato;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+.j{
+    cursor: pointer;
+    color:darkmagenta;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: normal;
+}
+
+#header{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(91, 141, 180);
+
+    
+}
+.table-header{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#page{  
+   
+    padding-left: 40px;
+    background-color: aliceblue;
+    height: 700px;
+    transition:cubic-bezier(0.23, 1, 0.320, 1)
+}
+.dark{  
+   
+    padding-left: 40px;
+    background-color: rgb(27, 44, 59);
+    height: 700px;
+
+}
+.buttons{
+    color: rgb(74, 99, 24);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+cursor: pointer;
+background-color: rgb(133, 196, 207);
+border: 2px;
+border-color:  rgb(193, 246, 255);
+width: 100px;
+height: 30px;
+border-width: 2px;
+border-style:ridge;
+
+}
+.tabletop{
+    background-color: blueviolet;
+
+}
+#plusbutton{
+background-color: rgb(223, 255, 176);
+border-width:2px ;  
+border-style:ridge;
+border-color: rgb(216, 255, 157);
+}
+#minusbutton{
+background-color: rgb(255, 196, 186);
+border-width:2px ;  
+border-style:ridge;
+border-color: rgb(255, 182, 169);
+
+
+}
+
