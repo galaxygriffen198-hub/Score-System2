@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<div id="page">
+
+    <div id="top">
+    <h1 id="header">Scoring System</h1>
+<link rel="stylesheet" href="style.css">
+
+   <button class="buttons" id="button" onclick="window.location.href='page2.html'">Player list</button>
+   
+   <button class="buttons" id="changeNamesButton" onclick="window.location.href='index.html'">Change names</button>
+
+
+    <p class="text">Click on a player's name to change it</p>
+
+    </div>
+
+    <table class="score-table">
+        <tr id='tabletop'>
+            <th class="text" >Name</th>
+            <th class="text">Score</th>
+            <th class="text">plus</th>
+            <th class="text">minus</th>
+          <!--  <th>Change score</th> -->
+         
+        </tr>
+        <tr>
+            <td onclick="changeName01()" id="name1" class="blue">Player 1</td>
+            <td onclick="changeScore01()" id="score1" class="blue">0</td>
+            <td> <button onclick="plusScore01()" id="plusbutton" class="blue">+</button> </td>
+            <td> <button onclick="minusScore01()" id="minusbutton" class="blue">-</button> </td>
+           
+ <!-- <td> <input type="number" id="change1" value="0"> </td>  -->
+        </tr>
+
+        <tr>
+        <!-- red player 2-->
+         <td onclick="changeName02()" class="red" id="name2" class="2"> Player 2</td>
+         <td onclick="changeScore02()" class="red" id="score2" class="2">0</td>
+        <td> <button onclick="plusScore02()"id="plusbutton" class="red" >+</button> </td>
+        <td> <button onclick="minusScore02()" id="minusbutton" class="red">-</button> </td>
+
+        </tr>
+
+        <tr>
+        <!-- green player 3-->
+        <td onclick="changeName03()" class="green" id="name3" class="3"> Player 3</td>
+        <td onclick="changeScore03()" class="green" id="score3" class="3">0</td>
+        <td> <button onclick="plusScore03()" id="plusbutton" class="green" >+</button> </td>
+        <td> <button onclick="minusScore03()" id="minusbutton" class="green">-</button> </td>
+
+
+        </tr>
+        <tr>
+                <!-- yellow player 4-->
+        <td onclick="changeName04()" class="yellow" id="name4" class="4"> Player 4</td>
+        <td onclick="changeScore04()" class="yellow" id="score4" class="4">0</td>
+        <td> <button onclick="plusScore04()" id="plusbutton" class="yellow" >+</button> </td>
+        <td> <button onclick="minusScore04()" id="minusbutton" class="yellow">-</button> </td>
+    </tr>
+
+            <tr>
+                <!-- orange player 5-->
+        <td onclick="changeName05()" class="orange" id="name5" class="5"> Player 5</td>
+        <td onclick="changeScore05()" class="orange" id="score5" class="5">0</td>
+        <td> <button onclick="plusScore05()" id="plusbutton" class="orange" >+</button> </td>
+        <td> <button onclick="minusScore05()" id="minusbutton" class="orange">-</button> </td>
+    </tr>
+             <tr>
+                <!-- pink player 6-->
+        <td onclick="changeName06()" class="pink" id="name6" class="6"> Player 6</td>
+        <td onclick="changeScore06()" class="pink" id="score6" class="6">0</td>
+        <td> <button onclick="plusScore06()" id="plusbutton" class="pink" >+</button> </td>
+        <td> <button onclick="minusScore06()" id="minusbutton" class="pink">-</button> </td>
+    </tr>   
+             <tr>
+                <!-- auburn player 7-->
+        <td onclick="changeName07()" class="auburn" id="name7" class="7"> Player 7</td>
+        <td onclick="changeScore07()" class="auburn" id="score7" class="7">0</td>
+        <td> <button onclick="plusScore07()" id="plusbutton" class="auburn" >+</button> </td>
+        <td> <button onclick="minusScore07()" id="minusbutton" class="auburn">-</button> </td>
+    </tr>   
+             <tr>
+                <!-- purple player 8-->
+        <td onclick="changeName08()" class="purple" id="name8" class="8"> Player 8</td>
+        <td onclick="changeScore08()" class="purple" id="score8" class="8">0</td>
+        <td> <button onclick="plusScore08()" id="plusbutton" class="purple" >+</button> </td>
+        <td> <button onclick="minusScore08()" id="minusbutton" class="purple">-</button> </td>
+    </tr>   
+             <tr>
+                <!-- magenta player 9-->
+        <td onclick="changeName09()" class="magenta" id="name9" class="9"> Player 9</td>
+        <td onclick="changeScore09()" class="magenta" id="score9" class="9">0</td>
+        <td> <button onclick="plusScore09()" id="plusbutton" class="magenta" >+</button> </td>
+        <td> <button onclick="minusScore09()" id="minusbutton" class="magenta">-</button> </td>
+    </tr>   
+             <tr>
+                <!-- teal player 10-->
+        <td onclick="changeName10()" class="teal" id="name10" class="10"> Player 10</td>
+        <td onclick="changeScore10()" class="teal" id="score10" class="10">0</td>
+        <td> <button onclick="plusScore10()" id="plusbutton" class="teal" >+</button> </td>
+        <td> <button onclick="minusScore10()" id="minusbutton" class="teal">-</button> </td>
+    </tr>   
+             <tr>
+                <!-- a player 11-->
+        <td onclick="changeName11()" class="a" id="name11" class="11"> Player 11</td>
+        <td onclick="changeScore11()" class="a" id="score11" class="11">0</td>
+        <td> <button onclick="plusScore11()" id="plusbutton" class="a" >+</button> </td>
+        <td> <button onclick="minusScore11()" id="minusbutton" class="a">-</button> </td>
+    </tr>   
+                 <tr>
+                <!-- b player 12-->
+        <td onclick="changeName12()" class="b" id="name12" class="12"> Player 12</td>
+        <td onclick="changeScore12()" class="b" id="score12" class="12">0</td>
+        <td> <button onclick="plusScore12()" id="plusbutton" class="b" >+</button> </td>
+        <td> <button onclick="minusScore12()" id="minusbutton" class="b">-</button> </td>
+    </tr>   
+                 <tr>
+                <!-- c player 13-->
+        <td onclick="changeName13()" class="c" id="name13" class="13"> Player 13</td>
+        <td onclick="changeScore13()" class="c" id="score13" class="13">0</td>
+        <td> <button onclick="plusScore13()" id="plusbutton" class="c" >+</button> </td>
+        <td> <button onclick="minusScore13()" id="minusbutton" class="c">-</button> </td>
+    </tr>   
+                     <tr>
+                <!-- d player 14-->
+        <td onclick="changeName14()" class="d" id="name14" class="14"> Player 14</td>
+        <td onclick="changeScore14()" class="d" id="score14" class="14">0</td>
+        <td> <button onclick="plusScore14()" id="plusbutton" class="d" >+</button> </td>
+        <td> <button onclick="minusScore14()" id="minusbutton" class="d">-</button> </td>
+    </tr>   
+                         <tr>
+                <!-- e player 15-->
+        <td onclick="changeName15()" class="e" id="name15" class="15"> Player 15</td>
+        <td onclick="changeScore15()" class="e" id="score15" class="15">0</td>
+        <td> <button onclick="plusScore15()" id="plusbutton" class="e" >+</button> </td>
+        <td> <button onclick="minusScore15()" id="minusbutton" class="e">-</button> </td>
+    </tr>   
+                         <tr>
+                <!-- f player 16-->
+        <td onclick="changeName16()" class="f" id="name16" class="16"> Player 16</td>
+        <td onclick="changeScore16()" class="f" id="score16" class="16">0</td>
+        <td> <button onclick="plusScore16()" id="plusbutton"class="f" >+</button> </td>
+        <td> <button onclick="minusScore16()" id="minusbutton" class="f">-</button> </td>
+    </tr>  
+                             <tr>
+                <!-- g player 17-->
+        <td onclick="changeName17()" class="g" id="name17" class="17"> Player 17</td>
+        <td onclick="changeScore17()" class="g" id="score17" class="17">0</td>
+        <td> <button onclick="plusScore17()"  id="plusbutton"class="g" >+</button> </td>
+        <td> <button onclick="minusScore17()" id="minusbutton" class="g">-</button> </td>
+    </tr>  
+                                 <tr>
+                <!-- h player 18-->
+        <td onclick="changeName18()" class="h" id="name18" class="18"> Player 18</td>
+        <td onclick="changeScore18()" class="h" id="score18" class="18">0</td>
+        <td> <button onclick="plusScore18()" id="plusbutton" class="h" >+</button> </td>
+        <td> <button onclick="minusScore18()" id="minusbutton" class="h">-</button> </td>
+    </tr>  
+                                 <tr>
+                <!-- i player 19-->
+        <td onclick="changeName19()" class="i" id="name19" class="19"> Player 19</td>
+        <td onclick="changeScore19()" class="i" id="score19" class="19">0</td>
+        <td> <button onclick="plusScore19()" id="plusbutton" class="i" >+</button> </td>
+        <td> <button onclick="minusScore19()" id="minusbutton" class="i">-</button> </td>
+    </tr>  
+                                     <tr>
+                <!-- j player 20-->
+        <td onclick="changeName20()" class="j" id="name20" class="20"> Player 20</td>
+        <td onclick="changeScore20()" class="j" id="score20" class="20">0</td>
+        <td> <button onclick="plusScore20()" id="plusbutton" class="j" >+</button> </td>
+        <td> <button onclick="minusScore20()" id="minusbutton" class="j">-</button> </td>
+    </tr>  
+    </table>
+
+    <br></br>
+
+<!-- <button id="saveButton" onclick="saveChanges()">Save Changes</button> -->
+
+</head>
+
+<body>
+ <!----  <button id="toggle" onclick="ToggleTheme()"> Appearance</button> -->
+   <!--- <button id="TESTBUTTON">Check</button> -->
+ <!----   <p id="TESTP">...</p> -->
+<script src="script.js"></script>
+
+</body>
+</div>
+
+
+</html>
+<footer id="footer"> </footer>
